@@ -2,11 +2,11 @@
 
 [文档首页](/XioYim/Healthy_Diet/wiki/Wiki) · [玩家指南](/XioYim/Healthy_Diet/wiki/Guide-ZH) · [English](/XioYim/Healthy_Diet/wiki/Admin-EN)
 
-> 适用范围：Forge 1.20.1 源码 1.12.91、NeoForge 1.21.1 源码 2.6.91。说明的是当前源码而非保证已公开下载的版本；正式服升级前先备份配置和世界，核对实际文件及加载器。最近两线构建完成，最新 UI 尚未实机验收。
+> 本页介绍 Healthy Diet 的服务器配置与管理入口；功能与文件布局请以实际安装的公开文件为准。正式服升级前先备份配置和世界，并核对 Minecraft 版本、加载器及客户端兼容性。
 
 ## 先做哪几件事
 
-1. 为服务器与玩家选择**同一条 Minecraft／加载器线路**的文件，并按对应发布版本配套客户端；不要把 Forge 1.20.1 与 NeoForge 1.21.1 混用。
+1. 为服务器与玩家选择**同一条 Minecraft／加载器线路**的兼容文件；不要混用不同 Minecraft 版本或加载器的构建。
 2. 用 `/headiet` 和 `/hdinfo` 检查当前营养组及示例食物；默认提供六组营养和部分内置物品配置，实际规则可被配置包或服务器覆盖。
 3. OP4 持食物执行 `/hdui` 打开物品配置中心；用 `/hdui create` 管理营养组、品质等级及品级，用 `/hdui stage` 管理阶段和联动加成。基础玩法也可通过数据包配置。
 4. 若要调整保质期与温度联动，在物品编辑器及 `server.json` 的 `gameplay` 区分别核对项目设置；可选模组只有在实际安装并启用时才参与对应功能。
@@ -50,7 +50,7 @@
 <details>
 <summary>Forge 与 NeoForge 的一个联动差异</summary>
 
-Forge 1.20.1 的冰箱／冷冻柜就绪诊断要求相应的 Refurbished Furniture 模组；NeoForge 1.21.1 除该模组外还需其 `framework`。这只是就绪判定差异，不意味着两条线可以混用 jar，也不意味着未装家具时基础营养玩法不可用。
+Forge 线路的冰箱／冷冻柜就绪诊断要求相应的 Refurbished Furniture 模组；NeoForge 线路还会检查其 `framework`。这是对应联动的就绪条件，不意味着不同加载器的文件可以混用，也不意味着未装家具时基础营养玩法不可用。
 
 </details>
 
@@ -99,6 +99,6 @@ config/healthy_diet/datapack/data/<命名空间>/healthy_diet/blocks/<方块>.js
 <details>
 <summary>什么时候需要重启，而不是只用 `/hdreload`？</summary>
 
-例如启动期品质物品注册方案需要两端拥有匹配的定义并在启动时应用；修改启动期内容不能只靠登录后同步或 `/hdreload`。此外，客户端本地显示文件的刷新方式也不同于服务端玩法配置。具体以当前版本和游戏内反馈为准。
+例如启动期品质物品注册方案需要两端拥有匹配的定义并在启动时应用；修改启动期内容不能只靠登录后同步或 `/hdreload`。此外，客户端本地显示文件的刷新方式也不同于服务端玩法配置。具体以实际安装文件和游戏内反馈为准。
 
 </details>
