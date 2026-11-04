@@ -2,7 +2,7 @@
 
 [文档首页](/XioYim/Healthy_Diet/wiki/Wiki) · [English](/XioYim/Healthy_Diet/wiki/Guide-EN) · [服主配置与指令](/XioYim/Healthy_Diet/wiki/Admin-ZH)
 
-> **适用范围：**本页根据 Forge 1.20.1（源码 1.12.91）与 NeoForge 1.21.1（源码 2.6.91）的共同功能编写。源码版本不等于当前公开下载版本；具体文件请以下载页为准。两线最近 UI 改动已构建，尚未完成游戏内实机验收。
+> **适用范围：**本页介绍 Healthy Diet 的玩家玩法。Minecraft 版本、加载器、具体功能及可选联动以你安装的公开文件和服务器配置为准。
 
 ## 这个模组改变了什么？
 
@@ -12,7 +12,7 @@
 
 ## 开始游玩
 
-1. 使用与你的 Minecraft 和加载器匹配的 Healthy Diet 文件。加入服务器时，客户端也须使用服务器对应线路与兼容的协议版本；不要把 Forge 1.20.1 和 NeoForge 1.21.1 文件混用。
+1. 使用与你的 Minecraft 版本和加载器匹配的 Healthy Diet 文件。加入服务器时，客户端与服务端须使用兼容的构建；不同 Minecraft 版本或加载器的文件不能混用。
 2. 在游戏里输入 `/headiet` 打开自己的营养面板，查看营养组和当前值。
 3. 拿着食物输入 `/hdinfo`，查询该物品匹配变体的服务端配置并打开本机食物查询器；也可以用 `/hdinfo minecraft:apple` 查询指定物品的默认堆叠。查询器是信息展示页，不会修改游戏配置。
 4. 看食物的 Tooltip：它可以展示营养、重复进食与保质期等信息；服主可设定哪些行常显、哪些要按 Shift 展开。
@@ -56,16 +56,9 @@
 
 Healthy Diet 提供可配置的营养显示、物品 Tooltip、品质与品级表现，包括颜色、渐变、分段文字及按 Shift 展开的行。相关内容既可以用于解释食物机制，也可以用于服务器的自定义展示。**TitlePro** 则是同一模组附带的屏幕文字系统，能显示标题、表格和颜色覆盖层；它可被物品事件或管理员命令使用，并不是进食所必需的前置功能。
 
-## 两条线路与可选联动
+## 加载器与可选联动
 
-| 项目 | Forge 1.20.1 | NeoForge 1.21.1 |
-| --- | --- | --- |
-| 本 Wiki 使用的源码版本 | 1.12.91 | 2.6.91 |
-| `/headiet`、`/hdinfo`、`/hdtemperature` | 支持 | 支持 |
-| 营养、厌倦、保质期、自定义食物配置 | 支持 | 支持 |
-| 冰箱 / 冷冻柜就绪诊断 | 需相应家具模组 | 除家具模组外还需其 `framework` |
-
-Jade、Legendary Survival Overhaul、Ecliptic Seasons 与家具等是**按功能启用的可选联动**，不是基础游玩都必须安装的前置。两线的可下载版本可能落后于本页列出的源码版本；请核对实际发布文件与服务器配置。当前没有正在维护的 Fabric 版。
+Jade、Legendary Survival Overhaul、Ecliptic Seasons 与家具等是**按功能启用的可选联动**，不是基础游玩都必须安装的前置。冰箱／冷冻柜还需相应家具模组和可工作的设备；NeoForge 线路的相关就绪诊断还会检查 `framework`。请在文件页核对你所用 Minecraft 版本、加载器和第三方模组的兼容性。
 
 ## 常见问题
 
@@ -86,6 +79,6 @@ Jade、Legendary Survival Overhaul、Ecliptic Seasons 与家具等是**按功能
 <details>
 <summary>能直接把旧教程里的配置目录复制到新版吗？</summary>
 
-不能假定。最新版使用 `config/healthy_diet/server.json`、`shelf_life/`、`colors/`、`temperature/` 等新结构，旧教程里的 `shelf_env/`、`rarity_and_colors/` 和多个独立服务端文件不是本页所述的现行通用结构。升级前备份配置，按两线对应版本检查 [服主配置与指令](/XioYim/Healthy_Diet/wiki/Admin-ZH)。
+不能假定。本文所述配置使用 `config/healthy_diet/server.json`、`shelf_life/`、`colors/`、`temperature/` 等结构；旧教程里的 `shelf_env/`、`rarity_and_colors/` 和多个独立服务端文件不能直接照搬。升级前备份配置，按安装文件检查 [服主配置与指令](/XioYim/Healthy_Diet/wiki/Admin-ZH)。
 
 </details>
