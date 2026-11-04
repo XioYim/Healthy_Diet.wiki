@@ -11,6 +11,7 @@ Healthy Diet 为食物加入可配置的营养、重复进食限制与保质期�
 | --- | --- | --- |
 | 玩法与入门 / Gameplay and first steps | [中文指南](/XioYim/Healthy_Diet/wiki/Guide-ZH) | [Player Guide](/XioYim/Healthy_Diet/wiki/Guide-EN) |
 | 交互演示 / Interactive demo | [打开演示](https://xioyim.github.io/Healthy_Diet/nutrition-demo/) | [Open demo](https://xioyim.github.io/Healthy_Diet/nutrition-demo/) |
+| 功能指南 / Feature guide | [中文图文指南](https://xioyim.github.io/Healthy_Diet/guide/) | [Illustrated guide (Chinese)](https://xioyim.github.io/Healthy_Diet/guide/) |
 | 配置、权限与命令 / Configuration and commands | [服主配置与指令](/XioYim/Healthy_Diet/wiki/Admin-ZH) | [Server & Configuration Guide](/XioYim/Healthy_Diet/wiki/Admin-EN) |
 
 [Modrinth 项目页 / Project page](https://modrinth.com/mod/healthy_diet) · [Wiki 入口 / Wiki index](/XioYim/Healthy_Diet/wiki/Wiki)
