@@ -2,7 +2,7 @@
 
 [Wiki home](/XioYim/Healthy_Diet/wiki/Wiki) · [简体中文](/XioYim/Healthy_Diet/wiki/Guide-ZH) · [Server and commands](/XioYim/Healthy_Diet/wiki/Admin-EN)
 
-> **Scope:** This guide covers features common to the Forge 1.20.1 source build (1.12.91) and the NeoForge 1.21.1 source build (2.6.91). These are not claims that both builds are already downloadable. Check the published files for your Minecraft version and loader. Recent UI changes have been built but not yet verified in-game.
+> **Scope:** This guide explains Healthy Diet's player-facing features. Check the published file for your Minecraft version, loader and optional integrations; the server determines which rules are enabled.
 
 ## What does Healthy Diet change?
 
@@ -12,7 +12,7 @@ The server defines the gameplay rules. Owners can configure vanilla and other mo
 
 ## First steps
 
-1. Install a file that matches your Minecraft version and loader. When joining a server, use a compatible build for that server's line and protocol. Do not mix the Forge 1.20.1 and NeoForge 1.21.1 files.
+1. Install a file that matches your Minecraft version and loader. When joining a server, use a compatible build for that server; files for different versions or loaders are not interchangeable.
 2. Run `/headiet` to open your own nutrition screen and see your groups and current values.
 3. Hold a food item and run `/hdinfo` to query its matching item variant from the server and open the local food viewer. `/hdinfo minecraft:apple` queries the default stack of a named item. The viewer displays information; it does not change game configuration.
 4. Inspect food tooltips for configured nutrition, repetition and shelf-life data. The server owner can decide which lines appear immediately or when Shift is held.
@@ -56,16 +56,9 @@ Ambient temperature can integrate with **Legendary Survival Overhaul** and **Ecl
 
 Healthy Diet provides configurable nutrition displays, item tooltips, quality and rarity presentation. This can include colors, gradients, segmented text and lines revealed with Shift. It helps servers communicate gameplay rules and customize how items look. **TitlePro** is an additional on-screen text system shipped with the mod: it can display titles, tables and color overlays through item events or admin commands. It is not required to eat food.
 
-## Source-build matrix and optional integrations
+## Loaders and optional integrations
 
-| Area | Forge 1.20.1 | NeoForge 1.21.1 |
-| --- | --- | --- |
-| Source version covered here | 1.12.91 | 2.6.91 |
-| `/headiet`, `/hdinfo`, `/hdtemperature` | Present | Present |
-| Nutrition, repetition, shelf life and item configuration | Present | Present |
-| Fridge/freezer ready-state diagnostic | Requires the relevant furniture mod | Also requires its `framework` |
-
-Jade, Legendary Survival Overhaul, Ecliptic Seasons and furniture integrations are **optional, feature-specific integrations**, not universal requirements for basic play. Publicly downloadable builds may lag behind these source versions. There is no currently maintained Fabric line.
+Jade, Legendary Survival Overhaul, Ecliptic Seasons and furniture integrations are **optional, feature-specific integrations**, not universal requirements for basic play. Fridge/freezer behavior also requires the relevant furniture mod and a working device; the NeoForge line additionally checks for its `framework` when reporting readiness. Check the published files for compatibility with your Minecraft version, loader and other mods.
 
 ## Frequently asked questions
 
@@ -86,6 +79,6 @@ No. It displays a server-supplied snapshot in a browser page on your own compute
 <details>
 <summary>Can I copy config directories from an older guide?</summary>
 
-Do not assume so. The current structure includes `config/healthy_diet/server.json`, `shelf_life/`, `colors/` and `temperature/`. Older paths such as `shelf_env/`, `rarity_and_colors/` and separate server settings files do not describe the shared current layout. Back up your files before upgrading and read the [server guide](/XioYim/Healthy_Diet/wiki/Admin-EN) for your line.
+Do not assume so. The layout described here includes `config/healthy_diet/server.json`, `shelf_life/`, `colors/` and `temperature/`. Older paths such as `shelf_env/`, `rarity_and_colors/` and separate server settings files cannot simply be copied over. Back up your files before upgrading and check the [server guide](/XioYim/Healthy_Diet/wiki/Admin-EN) against the file you install.
 
 </details>
