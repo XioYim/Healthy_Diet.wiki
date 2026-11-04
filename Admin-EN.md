@@ -2,11 +2,11 @@
 
 [Wiki home](/XioYim/Healthy_Diet/wiki/Wiki) · [Player guide](/XioYim/Healthy_Diet/wiki/Guide-EN) · [简体中文](/XioYim/Healthy_Diet/wiki/Admin-ZH)
 
-> Scope: Forge 1.20.1 source build 1.12.91 and NeoForge 1.21.1 source build 2.6.91. This describes current source, not a guarantee that these exact builds have been published. Back up the world and configs before upgrading a live server. Recent changes have built successfully, but the latest UI changes have not been verified in-game.
+> This guide covers Healthy Diet's server configuration and administration. Feature availability and file layout depend on the published file you install. Back up the world and configs before upgrading, and check Minecraft version, loader and client compatibility.
 
 ## Where to begin
 
-1. Select a Healthy Diet file for **one Minecraft version and loader line**, and make sure clients and server use compatible builds for that line. Forge 1.20.1 and NeoForge 1.21.1 files are not interchangeable.
+1. Select compatible Healthy Diet files for **one Minecraft version and loader line** across clients and server. Files for different versions or loaders are not interchangeable.
 2. Inspect the current groups with `/headiet` and an example food with `/hdinfo`. A fresh setup offers six groups and bundled item entries, but packs and server settings can override actual behavior.
 3. As an OP4 administrator, hold an item and use `/hdui` for its config hub. `/hdui create` manages groups, quality levels and rarities; `/hdui stage` manages stages and linked bonuses. Datapacks can also define gameplay content.
 4. Review per-item shelf-life settings and the `gameplay` part of `server.json` before enabling temperature integrations. Optional mods participate only when installed and enabled.
@@ -50,7 +50,7 @@ Item configurations may set lifetime, expiry result, food temperature and temper
 <details>
 <summary>One difference between the Forge and NeoForge lines</summary>
 
-Forge 1.20.1 checks for the relevant Refurbished Furniture mod when reporting fridge/freezer readiness. NeoForge 1.21.1 also checks for its `framework`. This does not make their jars interchangeable or make the furniture mod a requirement for basic nutrition play.
+The Forge line checks for the relevant Refurbished Furniture mod when reporting fridge/freezer readiness; the NeoForge line also checks for its `framework`. These are integration readiness conditions, not requirements for basic nutrition play or reasons to mix loader-specific jars.
 
 </details>
 
@@ -99,6 +99,6 @@ Availability of the third-party mod itself depends on your target game version. 
 <details>
 <summary>When is a restart needed instead of `/hdreload`?</summary>
 
-Startup-registered quality items, for example, need matching definitions on both ends before activation. A post-login sync or `/hdreload` cannot replace startup registration. Some locally read client display files also refresh differently from server gameplay settings. Follow the requirements of the version you actually install.
+Startup-registered quality items, for example, need matching definitions on both ends before activation. A post-login sync or `/hdreload` cannot replace startup registration. Some locally read client display files also refresh differently from server gameplay settings. Follow the requirements of the file you actually install.
 
 </details>
