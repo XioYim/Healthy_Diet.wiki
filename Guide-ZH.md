@@ -30,6 +30,8 @@
 
 想先直观看看营养组和组合条件如何运作？可以打开[营养交互演示](https://xioyim.github.io/Healthy_Diet/nutrition-demo/)。页面使用虚构示例数据，不连接游戏，也不代表任何服务器的实际阈值。
 
+更完整的图文说明见[功能指南](https://xioyim.github.io/Healthy_Diet/guide/)；目前已完成营养值样章，其余章节会继续补充。
+
 ## 重复吃一种食物
 
 服主可以分别配置两类限制：
