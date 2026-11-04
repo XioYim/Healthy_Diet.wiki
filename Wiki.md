@@ -18,4 +18,6 @@ Healthy Diet 为食物建立三条彼此相连的规则：**营养组与阶段**
 
 演示视频 / Demo video: https://www.bilibili.com/video/BV1tHYu6REwz
 
+营养交互演示 / Interactive nutrition demo: [打开演示 / Open demo](https://xioyim.github.io/Healthy_Diet/nutrition-demo/)（示例数据，不连接游戏 / sample data, no game connection）
+
 [Modrinth 项目页 / Project page](https://modrinth.com/mod/healthy_diet)
