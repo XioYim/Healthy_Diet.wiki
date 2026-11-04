@@ -28,8 +28,6 @@ A food can contribute to multiple groups: the bundled apple entry, for example, 
 
 Groups may have multiple numeric **stages**, each with its own label, description and commands on entry. Conditions spanning several groups can grant attribute modifiers or potion effects. Stages and bonuses are configurable, not a fixed set of thresholds every server must use.
 
-Want a quick look at how groups and combined conditions work? Try the [interactive nutrition demo](https://xioyim.github.io/Healthy_Diet/nutrition-demo/). It uses invented sample data, does not connect to the game, and does not represent any server's real thresholds.
-
 For a longer illustrated guide, see the [feature guide](https://xioyim.github.io/Healthy_Diet/guide/) (Chinese for now; English chapters will follow).
 
 ## Repeating the same food
