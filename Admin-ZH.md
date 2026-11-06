@@ -1,12 +1,12 @@
 # Healthy Diet · 服主配置与指令
 
-[文档首页](/XioYim/Healthy_Diet/wiki/Wiki) · [玩家指南](/XioYim/Healthy_Diet/wiki/Guide-ZH) · [English](/XioYim/Healthy_Diet/wiki/Admin-EN)
+[首页](/XioYim/Healthy_Diet/wiki) · [介绍](/XioYim/Healthy_Diet/wiki/Introduction) · [玩家指南](/XioYim/Healthy_Diet/wiki/Guide-ZH) · [English](/XioYim/Healthy_Diet/wiki/Admin-EN)
 
-> 本页介绍 Healthy Diet 的服务器配置与管理入口；功能与文件布局请以实际安装的公开文件为准，可在 [Modrinth 项目页](https://modrinth.com/mod/healthy_diet) 的文件列表核对版本、加载器与兼容性。正式服升级前先备份配置和世界，并核对 Minecraft 版本、加载器及客户端兼容性。
+> 本页介绍 Healthy Diet 的服务器配置与管理入口。安装、版本与兼容性见[介绍页](/XioYim/Healthy_Diet/wiki/Introduction)。正式服升级前先备份配置和世界。
 
 ## 先做哪几件事
 
-1. 为服务器与玩家选择**同一条 Minecraft／加载器线路**的兼容文件；不要混用不同 Minecraft 版本或加载器的构建。公开文件与兼容性见 [Modrinth 项目页](https://modrinth.com/mod/healthy_diet)。
+1. 为服务器与玩家选择**同一条 Minecraft／加载器线路**的兼容文件；不要混用不同 Minecraft 版本或加载器的构建。
 2. 用 `/headiet` 和 `/hdinfo` 检查当前营养组及示例食物；默认提供六组营养和部分内置物品配置，实际规则可被配置包或服务器覆盖。
 3. OP4 持食物执行 `/hdui` 打开物品配置中心；用 `/hdui create` 管理营养组、品质等级及品级，用 `/hdui stage` 管理阶段和联动加成。基础玩法也可通过数据包配置。
 4. 若要调整保质期与温度联动，在物品编辑器及 `server.json` 的 `gameplay` 区分别核对项目设置；可选模组只有在实际安装并启用时才参与对应功能。
