@@ -1,8 +1,8 @@
 # Healthy Diet · 中文玩家指南
 
-[文档首页](/XioYim/Healthy_Diet/wiki/Wiki) · [English](/XioYim/Healthy_Diet/wiki/Guide-EN) · [服主配置与指令](/XioYim/Healthy_Diet/wiki/Admin-ZH)
+[首页](/XioYim/Healthy_Diet/wiki) · [介绍](/XioYim/Healthy_Diet/wiki/Introduction) · [English](/XioYim/Healthy_Diet/wiki/Guide-EN) · [服主配置与指令](/XioYim/Healthy_Diet/wiki/Admin-ZH)
 
-> **适用范围：**本页介绍 Healthy Diet 的玩家玩法。Minecraft 版本、加载器、具体功能及可选联动以你安装的公开文件和服务器配置为准。文档介绍可配置功能，不代表每个公开文件、服务器或物品都会启用全部功能。
+> **适用范围：**本页介绍 Healthy Diet 的玩家玩法。安装、版本与兼容性见[介绍页](/XioYim/Healthy_Diet/wiki/Introduction)。
 
 ## 这个模组改变了什么？
 
@@ -12,7 +12,7 @@
 
 ## 开始游玩
 
-1. 使用与你的 Minecraft 版本和加载器匹配的 Healthy Diet 文件，可在 [Modrinth 项目页](https://modrinth.com/mod/healthy_diet) 的文件列表核对兼容性。加入服务器时，客户端与服务端须使用兼容的构建；不同 Minecraft 版本或加载器的文件不能混用。
+1. 使用与你的 Minecraft 版本和加载器匹配的 Healthy Diet 文件。加入服务器时，客户端与服务端须使用兼容的构建；不同 Minecraft 版本或加载器的文件不能混用。
 2. 在游戏里输入 `/headiet` 打开自己的营养面板，查看营养组和当前值。
 3. 拿着食物输入 `/hdinfo`，查询该物品匹配变体的服务端配置并打开本机食物查询器；也可以用 `/hdinfo minecraft:apple` 查询指定物品的默认堆叠。查询器是信息展示页，不会修改游戏配置。
 4. 看食物的 Tooltip：它可以展示营养、重复进食与保质期等信息；服主可设定哪些行常显、哪些要按 Shift 展开。
@@ -27,8 +27,6 @@
 一份食物可以同时增加多个营养组。例如内置苹果配置同时给水果和糖分；除了营养值，食物本身还能有额外状态效果或条件规则。营养值也会按组设置衰减，而不是永远只增不减。
 
 每个组可以设置多个数值**阶段**。阶段能有名称、说明和进入时触发的指令；此外，多个组的数值条件可以组合成属性和药水加成。阶段与加成是可配置的，不要把某张示意图的阈值误认为所有服务器的固定数值。
-
-更完整的图文说明见[功能指南](https://xioyim.github.io/Healthy_Diet/guide/)，涵盖营养、厌倦、保质期、品质、Tooltip、TitlePro、配置项与服主手册。
 
 ## 重复吃一种食物
 
@@ -60,7 +58,7 @@ Healthy Diet 提供可配置的营养显示、物品 Tooltip、品质与品级�
 
 ## 加载器与可选联动
 
-Jade、Legendary Survival Overhaul、Ecliptic Seasons 与家具等是**按功能启用的可选联动**，不是基础游玩都必须安装的前置。冰箱／冷冻柜还需相应家具模组和可工作的设备；NeoForge 线路的相关就绪诊断还会检查 `framework`。请在 [Modrinth 项目页](https://modrinth.com/mod/healthy_diet) 的文件列表核对你所用 Minecraft 版本、加载器和第三方模组的兼容性。
+Jade、Legendary Survival Overhaul、Ecliptic Seasons 与家具等是**按功能启用的可选联动**，不是基础游玩都必须安装的前置。冰箱／冷冻柜还需相应家具模组和可工作的设备；NeoForge 线路的相关就绪诊断还会检查 `framework`。请在[介绍页](/XioYim/Healthy_Diet/wiki/Introduction)核对你的 Minecraft 版本、加载器和第三方模组兼容性。
 
 ## 常见问题
 
