@@ -2,7 +2,7 @@
 
 [Wiki home](/XioYim/Healthy_Diet/wiki/Wiki) · [简体中文](/XioYim/Healthy_Diet/wiki/Guide-ZH) · [Server and commands](/XioYim/Healthy_Diet/wiki/Admin-EN)
 
-> **Scope:** This guide explains Healthy Diet's player-facing features. Check the published file for your Minecraft version, loader and optional integrations; the server determines which rules are enabled.
+> **Scope:** This guide explains Healthy Diet's player-facing features. Check the published file for your Minecraft version, loader and optional integrations; the server determines which rules are enabled. These pages describe configurable features, not a promise that every published file, server or item enables all of them.
 
 ## What does Healthy Diet change?
 
@@ -12,7 +12,7 @@ The server defines the gameplay rules. Owners can configure vanilla and other mo
 
 ## First steps
 
-1. Install a file that matches your Minecraft version and loader. When joining a server, use a compatible build for that server; files for different versions or loaders are not interchangeable.
+1. Install a file that matches your Minecraft version and loader; check compatibility in the [Modrinth project page](https://modrinth.com/mod/healthy_diet) file list. When joining a server, use a compatible build for that server; files for different versions or loaders are not interchangeable.
 2. Run `/headiet` to open your own nutrition screen and see your groups and current values.
 3. Hold a food item and run `/hdinfo` to query its matching item variant from the server and open the local food viewer. `/hdinfo minecraft:apple` queries the default stack of a named item. The viewer displays information; it does not change game configuration.
 4. Inspect food tooltips for configured nutrition, repetition and shelf-life data. The server owner can decide which lines appear immediately or when Shift is held.
@@ -28,7 +28,7 @@ A food can contribute to multiple groups: the bundled apple entry, for example, 
 
 Groups may have multiple numeric **stages**, each with its own label, description and commands on entry. Conditions spanning several groups can grant attribute modifiers or potion effects. Stages and bonuses are configurable, not a fixed set of thresholds every server must use.
 
-For a longer illustrated guide, see the [feature guide](https://xioyim.github.io/Healthy_Diet/guide/) (Chinese for now; English chapters will follow).
+For a longer illustrated guide, see the [feature guide](https://xioyim.github.io/Healthy_Diet/guide/) (Chinese; it covers nutrition, fatigue, shelf life, quality, tooltips, TitlePro, configuration and server administration).
 
 ## Repeating the same food
 
@@ -60,7 +60,7 @@ Healthy Diet provides configurable nutrition displays, item tooltips, quality an
 
 ## Loaders and optional integrations
 
-Jade, Legendary Survival Overhaul, Ecliptic Seasons and furniture integrations are **optional, feature-specific integrations**, not universal requirements for basic play. Fridge/freezer behavior also requires the relevant furniture mod and a working device; the NeoForge line additionally checks for its `framework` when reporting readiness. Check the published files for compatibility with your Minecraft version, loader and other mods.
+Jade, Legendary Survival Overhaul, Ecliptic Seasons and furniture integrations are **optional, feature-specific integrations**, not universal requirements for basic play. Fridge/freezer behavior also requires the relevant furniture mod and a working device; the NeoForge line additionally checks for its `framework` when reporting readiness. Check the [Modrinth project page](https://modrinth.com/mod/healthy_diet) file list for compatibility with your Minecraft version, loader and other mods.
 
 ## Frequently asked questions
 
