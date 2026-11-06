@@ -2,11 +2,11 @@
 
 [Wiki home](/XioYim/Healthy_Diet/wiki/Wiki) · [Player guide](/XioYim/Healthy_Diet/wiki/Guide-EN) · [简体中文](/XioYim/Healthy_Diet/wiki/Admin-ZH)
 
-> This guide covers Healthy Diet's server configuration and administration. Feature availability and file layout depend on the published file you install. Back up the world and configs before upgrading, and check Minecraft version, loader and client compatibility.
+> This guide covers Healthy Diet's server configuration and administration. Feature availability and file layout depend on the published file you install; check the [Modrinth project page](https://modrinth.com/mod/healthy_diet) file list for the version, loader and compatibility. Back up the world and configs before upgrading, and check Minecraft version, loader and client compatibility.
 
 ## Where to begin
 
-1. Select compatible Healthy Diet files for **one Minecraft version and loader line** across clients and server. Files for different versions or loaders are not interchangeable.
+1. Select compatible Healthy Diet files for **one Minecraft version and loader line** across clients and server. Files for different versions or loaders are not interchangeable. See the [Modrinth project page](https://modrinth.com/mod/healthy_diet) for published files and compatibility.
 2. Inspect the current groups with `/headiet` and an example food with `/hdinfo`. A fresh setup offers six groups and bundled item entries, but packs and server settings can override actual behavior.
 3. As an OP4 administrator, hold an item and use `/hdui` for its config hub. `/hdui create` manages groups, quality levels and rarities; `/hdui stage` manages stages and linked bonuses. Datapacks can also define gameplay content.
 4. Review per-item shelf-life settings and the `gameplay` part of `server.json` before enabling temperature integrations. Optional mods participate only when installed and enabled.
