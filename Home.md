@@ -1,1 +1,1 @@
-[中文图文指南](https://xioyim.github.io/Healthy_Diet/guide/)  ·  [English Illustrated Guide](https://xioyim.github.io/Healthy_Diet/guide/en/)
+[中文图文指南](https://xioyim.github.io/Healthy_Diet/guide/)  ·  [English Illustrated Guide](https://xioyim.github.io/Healthy_Diet/guide/en/)  ·  [繁體中文指南](https://xioyim.github.io/Healthy_Diet/guide/zh-tw/)  ·  [日本語ガイド](https://xioyim.github.io/Healthy_Diet/guide/ja/)  ·  [한국어 가이드](https://xioyim.github.io/Healthy_Diet/guide/ko/)  ·  [Русское руководство](https://xioyim.github.io/Healthy_Diet/guide/ru/)
